@@ -79,8 +79,7 @@ Upload nhiều ảnh cùng lúc (tối đa 10).
 Upload ảnh → nhận về **ảnh đã vẽ bounding box** (trả về file ảnh, không phải JSON).
 
 - Khung **xanh lá** = có đội mũ bảo hiểm
-- Khung **đỏ** = không đội mũ bảo hiểm
-- Khung **vàng** = người đi xe máy
+- Khung **xanh dương** = không đội mũ bảo hiểm
 
 ```bash
 curl -X POST "http://localhost:8000/api/v1/predict/visualize" \
@@ -120,4 +119,3 @@ Notebook training đầy đủ (EDA, augmentation, training curves, evaluation) 
 
 - `with helmet` — người đội mũ bảo hiểm
 - `without helmet` — người không đội mũ bảo hiểm
-- `motorcyclist` — người đi xe máy
